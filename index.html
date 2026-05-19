@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Rono Design Studio is a design studio crafting refined brand and digital experiences. The official website is launching soon."
+    />
+    <meta
+      name="keywords"
+      content="Rono Design Studio, Rono Designs, design studio, branding, digital design, website design, product design"
+    />
+    <meta name="author" content="Rono Design Studio" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#070d28" />
+    <title>Rono Design Studio</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="canonical" href="https://ronodesigns.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Rono Design Studio" />
+    <meta property="og:title" content="Rono Design Studio | Website Launching Soon" />
+    <meta
+      property="og:description"
+      content="Rono Design Studio is crafting refined brand and digital experiences. The official website is launching soon."
+    />
+    <meta property="og:url" content="https://ronodesigns.com/" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Rono Design Studio | Website Launching Soon" />
+    <meta
+      name="twitter:description"
+      content="Rono Design Studio is crafting refined brand and digital experiences. The official website is launching soon."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "Rono Design Studio",
+        "url": "https://ronodesigns.com/",
+        "email": "contact@ronodesigns.com",
+        "telephone": "+918760798283",
+        "description": "Rono Design Studio is a design studio crafting refined brand and digital experiences.",
+        "areaServed": "IN",
+        "sameAs": ["https://share.google/jwuGIyewX9AZa7zPU"]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Space+Mono:wght@400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg-top: #070d28;
+        --bg-bottom: #000000;
+        --panel: #02040c;
+        --line: #319afc;
+        --copy: #ccebff;
+        --white: #ffffff;
+        --gradient-a: #b6ff24;
+        --gradient-b: #17fbff;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html,
+      body {
+        min-height: 100%;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Figtree", Arial, sans-serif;
+        color: var(--white);
+        background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      img,
+      svg {
+        display: block;
+      }
+
+      .launch-page {
+        min-height: 100svh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        overflow: hidden;
+        padding: clamp(40px, 7vw, 96px) 32px;
+        background:
+          radial-gradient(circle at 50% 46%, rgba(49, 154, 252, 0.08), transparent 28rem),
+          linear-gradient(180deg, var(--bg-top) 0%, var(--bg-bottom) 100%);
+      }
+
+      .launch-shell {
+        width: min(100%, 884px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: clamp(64px, 11vh, 142px);
+      }
+
+      .brand {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+      }
+
+      .brand-logo {
+        width: 240px;
+        height: auto;
+      }
+
+      .brand-subtitle {
+        margin: 0;
+        padding-right: 4px;
+        font-family: "Space Mono", monospace;
+        font-size: 30px;
+        line-height: 1.15;
+        text-align: center;
+        text-transform: uppercase;
+      }
+
+      .launch-card {
+        width: max-content;
+        max-width: calc(100vw - 64px);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        padding: 44px 52px;
+        text-align: center;
+        white-space: nowrap;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        box-shadow: 0 8px 28px rgba(88, 102, 157, 0.2);
+      }
+
+      .launch-kicker {
+        margin: 0;
+        color: var(--copy);
+        font-size: 32px;
+        line-height: 1.2;
+        font-weight: 400;
+        opacity: 0.9;
+        text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+      }
+
+      .launch-title {
+        margin: 0;
+        font-size: 56px;
+        line-height: 1.08;
+        font-weight: 700;
+        color: transparent;
+        background-image: linear-gradient(
+          90deg,
+          var(--gradient-a) 0%,
+          #6dff66 28%,
+          var(--gradient-b) 50%,
+          #6dff66 72%,
+          var(--gradient-a) 100%
+        );
+        background-size: 220% 100%;
+        background-position: 0% 50%;
+        -webkit-background-clip: text;
+        background-clip: text;
+        animation: launch-gradient 8s ease-in-out infinite alternate;
+      }
+
+      .contact {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 36px;
+      }
+
+      .contact-heading {
+        margin: 0;
+        width: 100%;
+        color: var(--copy);
+        font-size: 32px;
+        line-height: 1.08;
+        font-weight: 400;
+        text-align: center;
+      }
+
+      .contact-actions {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+      }
+
+      .contact-button {
+        position: relative;
+        isolation: isolate;
+        width: 320px;
+        height: 80px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 20px 12px;
+        overflow: hidden;
+        color: var(--white);
+        font-size: 16px;
+        line-height: 1.25;
+        font-weight: 500;
+        text-align: center;
+        white-space: nowrap;
+        border: 1px solid var(--white);
+        border-radius: 100px;
+        box-shadow: 1px 4px 0 var(--white);
+        transition:
+          transform 220ms ease,
+          box-shadow 220ms ease,
+          background-color 220ms ease;
+      }
+
+      .contact-button:hover,
+      .contact-button:focus-visible {
+        transform: translateY(-2px);
+        background: rgba(255, 255, 255, 0.06);
+        box-shadow: 1px 6px 0 var(--white);
+      }
+
+      .contact-button:active {
+        transform: translateY(2px);
+        box-shadow: 1px 2px 0 var(--white);
+      }
+
+      .contact-button:focus-visible {
+        outline: 2px solid var(--gradient-b);
+        outline-offset: 5px;
+      }
+
+      .icon {
+        width: 24px;
+        height: 24px;
+        flex: 0 0 auto;
+      }
+
+      .icon.stroke {
+        fill: none;
+        stroke: currentColor;
+        stroke-width: 2;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+
+      @keyframes launch-gradient {
+        0% {
+          background-position: 0% 50%;
+        }
+
+        50% {
+          background-position: 100% 50%;
+        }
+
+        100% {
+          background-position: 18% 50%;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.001ms !important;
+          animation-iteration-count: 1 !important;
+          scroll-behavior: auto !important;
+          transition-duration: 0.001ms !important;
+        }
+      }
+
+      @media (max-width: 760px) {
+        .launch-page {
+          align-items: stretch;
+          min-height: 100svh;
+          padding: 70px 20px 48px;
+          overflow-x: hidden;
+        }
+
+        .launch-shell {
+          width: 100%;
+          justify-content: flex-start;
+          gap: 80px;
+        }
+
+        .brand {
+          gap: 7px;
+        }
+
+        .brand-logo {
+          width: 138px;
+        }
+
+        .brand-subtitle {
+          padding-right: 2px;
+          font-size: 17px;
+        }
+
+        .launch-card {
+          width: calc(100% + 40px);
+          margin-inline: -20px;
+          padding: 44px 20px;
+          border-right: 0;
+          border-left: 0;
+          border-radius: 0;
+        }
+
+        .launch-kicker {
+          font-size: 20px;
+        }
+
+        .launch-title {
+          max-width: 100%;
+          font-size: clamp(28px, 7.8vw, 32px);
+          white-space: normal;
+        }
+
+        .contact-heading {
+          font-size: 32px;
+        }
+
+        .contact-actions {
+          flex-direction: column;
+          gap: 40px;
+        }
+
+        .contact-button,
+        .contact-button.email {
+          width: min(100%, 330px);
+          font-size: 16px;
+          gap: 6px;
+          padding-inline: 12px;
+        }
+      }
+
+      @media (max-width: 360px) {
+        .launch-page {
+          padding-inline: 16px;
+        }
+
+        .launch-card {
+          width: calc(100% + 32px);
+          margin-inline: -16px;
+        }
+
+        .contact-button,
+        .contact-button.email {
+          font-size: 15px;
+          padding-inline: 10px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="launch-page" aria-labelledby="launch-title">
+      <div class="launch-shell">
+        <header class="brand" aria-label="Rono Design Studio">
+          <img
+            class="brand-logo"
+            src="./assets/rono-logo-desktop.svg"
+            alt="Rono"
+            width="240"
+            height="46"
+          />
+          <p class="brand-subtitle">Design Studio</p>
+        </header>
+
+        <section class="launch-card" aria-label="Website launch status">
+          <p class="launch-kicker">We&rsquo;re crafting something refined</p>
+          <h1 class="launch-title" id="launch-title">Website Launching Soon</h1>
+        </section>
+
+        <section class="contact" aria-labelledby="contact-heading">
+          <h2 class="contact-heading" id="contact-heading">Get in touch</h2>
+          <div class="contact-actions">
+            <a
+              class="contact-button"
+              href="https://wa.me/918760798283"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Chat with Rono Design Studio on WhatsApp"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  fill="#25D366"
+                  d="M12.04 2.24a9.69 9.69 0 0 0-8.33 14.66L2.5 21.76l4.99-1.17a9.68 9.68 0 1 0 4.55-18.35Z"
+                />
+                <path
+                  fill="#fff"
+                  d="M17.57 14.43c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.64-2.05-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35Z"
+                />
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+
+            <a
+              class="contact-button"
+              href="tel:+918760798283"
+              aria-label="Call Rono Design Studio at +91 8760798283"
+            >
+              <svg class="icon stroke" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.2 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.35 1.9.66 2.81a2 2 0 0 1-.45 2.11L8.05 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.31 1.85.53 2.81.66A2 2 0 0 1 22 16.92Z" />
+              </svg>
+              <span>+ 91 8760798283</span>
+            </a>
+
+            <a
+              class="contact-button email"
+              href="mailto:contact@ronodesigns.com"
+              aria-label="Email Rono Design Studio at contact@ronodesigns.com"
+            >
+              <svg class="icon stroke" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2Z" />
+                <path d="m22 6-10 7L2 6" />
+              </svg>
+              <span>contact@ronodesigns.com</span>
+            </a>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
